@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E1F5FE"
+    android:padding="20dp"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="👩⚕️"
+        android:textSize="80sp"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_message"
+        android:textSize="24sp"
+        android:textColor="#01579B"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sub_welcome"
+        android:textSize="18sp"
+        android:textColor="#01579B"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:id="@+id/btnProfile"
+            android:text="@string/btn_profile"
+            android:textSize="16sp"
+            android:backgroundTint="#29B6F6"
+            android:textColor="#FFFFFF"
+            android:layout_margin="8dp" />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:id="@+id/btnEducation"
+            android:text="@string/btn_education"
+            android:textSize="16sp"
+            android:backgroundTint="#29B6F6"
+            android:textColor="#FFFFFF"
+            android:layout_margin="8dp" />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:id="@+id/btnPrevention"
+            android:text="@string/btn_prevention"
+            android:textSize="16sp"
+            android:backgroundTint="#29B6F6"
+            android:textColor="#FFFFFF"
+            android:layout_margin="8dp" />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:id="@+id/btnGame1"
+            android:text="@string/btn_game1"
+            android:textSize="16sp"
+            android:backgroundTint="#29B6F6"
+            android:textColor="#FFFFFF"
+            android:layout_margin="8dp" />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:id="@+id/btnGame2"
+            android:text="@string/btn_game2"
+            android:textSize="16sp"
+            android:backgroundTint="#29B6F6"
+            android:textColor="#FFFFFF"
+
+            android:layout_margin="8dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

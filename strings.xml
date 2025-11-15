@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">mobile</string>
+    <string name="welcome_message">Halo! Aku Quro si Dokter Imut 👩⚕️</string>
+    <string name="sub_welcome">Yuk belajar jaga kesehatan paru-paru! 🌈</string>
+    <string name="btn_profile">Profil Quro 👩⚕️</string>
+    <string name="btn_education">Edukasi Paru 🫁</string>
+    <string name="btn_prevention">Cara Mencegah 🛡️</string>
+    <string name="btn_game1">Game Tebak Gambar 🎨</string>
+    <string name="btn_game2">Game Emoji Kuis 😊</string>
+
+    <string name="profile_title">Profil Dokter Quro 👩⚕️</string>
+    <string name="doctor_description">Hai! Aku Dokter Quro! 👩⚕️\n\nAku akan membantumu belajar tentang kesehatan paru-paru dengan cara yang seru! 🎉\n\nAku suka sekali mengajarkan anak-anak bagaimana menjaga tubuh tetap sehat dan kuat! 💪\n\nYuk bermain sambil belajar bersama aku! 🌟</string>
+
+    <string name="education_title">Edukasi Paru Sehat 🫁</string>
+    <string name="education_content">🫁 PARU-PARU adalah organ penting untuk bernapas\n\n🌬️ Kita hirup udara bersih, keluarkan udara kotor\n\n😷 Bronkopneumonia adalah sakit pada paru-paru\n\n🤒 Bisa menyebabkan batuk, demam, dan sulit bernapas\n\n💊 Tapi bisa dicegah dengan hidup sehat!</string>
+
+    <string name="prevention_title">Cara Mencegah Bronkopneumonia 🛡️</string>
+    <string name="prevention_content">1. 🧼 Cuci tangan pakai sabun\n2. 🍎 Makan buah dan sayur\n3. 💧 Minum air yang cukup\n4. 🏃‍♂️ Olahraga teratur\n5. 😴 Tidur yang cukup\n6. 🚭 Jauhi asap rokok\n7. 🏠 Jaga kebersihan rumah</string>
+</resources>

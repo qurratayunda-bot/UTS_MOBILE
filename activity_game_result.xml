@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_color"
+    android:padding="20dp"
+    android:gravity="center"
+    tools:context=".activity_game_result">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎉"
+        android:textSize="100sp"
+        android:layout_marginTop="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hasil Game 🏆"
+        android:textSize="24sp"
+        android:textColor="@color/text_color"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvFinalScore"
+        android:text="Skor Akhir: 0/3"
+        android:textSize="22sp"
+        android:textColor="@color/text_color"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"
+        android:padding="20dp"
+        android:background="@color/white" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvCorrectAnswers"
+        android:text="Jawaban Benar: 0"
+        android:textSize="18sp"
+        android:textColor="@color/text_color"
+        android:gravity="center"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvWrongAnswers"
+        android:text="Jawaban Salah: 0"
+        android:textSize="18sp"
+        android:textColor="@color/text_color"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvMessage"
+        android:text="Pesan motivasi"
+        android:textSize="18sp"
+        android:textColor="@color/text_color"
+        android:gravity="center"
+        android:padding="15dp"
+        android:background="@color/white"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:id="@+id/btnPlayAgain"
+        android:text="Main Lagi 🔄"
+        android:textSize="16sp"
+        android:backgroundTint="#29B6F6"
+        android:textColor="#FFFFFF"
+        android:layout_margin="8dp"/>
+
+    <Button
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:id="@+id/btnBackToMenu"
+        android:text="Kembali ke Menu 🏠"
+        android:textSize="16sp"
+        android:backgroundTint="#29B6F6"
+        android:textColor="#FFFFFF"
+        android:layout_margin="8dp"/>
+
+</LinearLayout>
